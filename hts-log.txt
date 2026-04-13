@@ -1,0 +1,32 @@
+HTTrack3.49-2+htsswf+htsjava launched on Tue, 14 Apr 2026 00:45:46 at http://localhost/Template2/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" http://localhost/Template2/ -O1 "C:\My Web Sites\Template2REV" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+00:45:55	Warning: 	file not stored in cache due to bogus state (incomplete type with OK (200), size 0): localhost/Template2/wp-admin/admin-post.php
+00:50:42	Warning: 	file not stored in cache due to bogus state (incomplete type with OK (200), size 0): localhost/Template2/wp-json/metform/v1/entries/insert/49
+00:50:48	Warning: 	file not stored in cache due to bogus state (incomplete type with OK (200), size 0): localhost/Template2/wp-content/plugins/essential-blocks/assets/js/eb-blocks-localize.js?ver=31d6cfe0d16ae931b73c
+00:51:25	Error: 	"Bad Request" (400) at link localhost/Template2/wp-admin/admin-ajax.php (from localhost/Template2/)
+00:55:35	Error: 	"Not Found" (404) at link localhost/wp-content/plugins/elementskit-lite/widgets/init/assets/img/arrow.png (from localhost/Template2/wp-content/plugins/elementskit-lite/widgets/init/assets/css/widget-styles.css?ver=3.8.2)
+00:55:35	Error: 	"Not Found" (404) at link localhost/wp-content/plugins/elementskit-lite/widgets/init/assets/img/sort_asc.png (from localhost/Template2/wp-content/plugins/elementskit-lite/widgets/init/assets/css/widget-styles.css?ver=3.8.2)
+00:55:35	Error: 	"Not Found" (404) at link localhost/wp-content/plugins/elementskit-lite/widgets/init/assets/img/sort_desc.png (from localhost/Template2/wp-content/plugins/elementskit-lite/widgets/init/assets/css/widget-styles.css?ver=3.8.2)
+00:55:35	Error: 	"Not Found" (404) at link localhost/wp-content/plugins/elementskit-lite/widgets/init/assets/img/sort_asc_disabled.png (from localhost/Template2/wp-content/plugins/elementskit-lite/widgets/init/assets/css/widget-styles.css?ver=3.8.2)
+00:55:35	Error: 	"Method Not Allowed" (405) at link localhost/Template2/xmlrpc.php (from localhost/Template2/komersial1/)
+00:55:35	Warning: 	Moved Permanently for localhost/Template2/?p=304
+00:55:35	Warning: 	File has moved from localhost/Template2/?p=304 to http://localhost/Template2/komersial1/
+00:57:11	Warning: 	Moved Permanently for localhost/Template2/?p=332
+00:57:11	Warning: 	File has moved from localhost/Template2/?p=332 to http://localhost/Template2/interior1/
+00:57:11	Warning: 	Moved Permanently for localhost/Template2/?p=334
+00:57:11	Warning: 	File has moved from localhost/Template2/?p=334 to http://localhost/Template2/interior2/
+00:57:11	Warning: 	Moved Permanently for localhost/Template2/?p=328
+00:57:11	Warning: 	File has moved from localhost/Template2/?p=328 to http://localhost/Template2/residensial1/
+00:57:11	Warning: 	Moved Permanently for localhost/Template2/?p=330
+00:57:11	Warning: 	File has moved from localhost/Template2/?p=330 to http://localhost/Template2/residensial2/
+00:57:12	Warning: 	Moved Permanently for localhost/Template2/?p=336
+00:57:12	Warning: 	File has moved from localhost/Template2/?p=336 to http://localhost/Template2/interior3/
+
+HTTrack Website Copier/3.49-2 mirror complete in 11 minutes 26 seconds : 186 links scanned, 173 files written (20125606 bytes overall) [20194378 bytes received at 29437 bytes/sec], 3.2 requests per connection
+(6 errors, 15 warnings, 0 messages)
